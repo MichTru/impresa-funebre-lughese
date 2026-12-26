@@ -78,8 +78,6 @@
   .hero-photo{position:relative;min-height:660px;overflow:hidden;background:#cfd6df}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:38% 50%;display:block}
   .hero-photo:after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(2,5,13,.52))}
-  .caption{position:absolute;z-index:1;right:1.4rem;bottom:1.4rem;background:rgba(2,5,13,.78);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.62rem .95rem;font-size:.86rem;font-weight:700;backdrop-filter:blur(8px)}
-  .place{position:absolute;z-index:1;left:1.4rem;top:1.4rem;background:rgba(255,255,255,.92);border-radius:999px;padding:.55rem .85rem;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
   .paths{max-width:1376px;margin:1.25rem auto 0;padding:0 2rem 2.5rem;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
   .path{background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.45rem 1.5rem;text-decoration:none;box-shadow:0 24px 54px rgba(5,11,24,.13);display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;min-height:150px}
   .path:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -106,7 +104,6 @@
     .hero-photo{order:-1;min-height:258px;height:258px}
     .hero-photo img{object-position:58% 52%}
     .place{left:1rem;top:1rem}
-    .caption{right:1rem;bottom:1rem;font-size:.78rem}
     .hero-copy{padding:2rem 1.25rem 1.6rem}
     h1{font-size:2.72rem;margin-top:1.15rem}
     .lead{font-size:1.04rem}
@@ -315,8 +312,6 @@
     </div>
     <figure class="hero-photo" style="margin:0">
       <img data-img="assets/hero-banner.jpg" alt="L’auto funebre dell’Impresa Funebre Lughese davanti alla Rocca di Lugo">
-      <span class="place">Lugo, La Rocca</span>
-      <figcaption class="caption">La nostra auto davanti alla Rocca di Lugo</figcaption>
     </figure>
   </section>
   <section class="paths" aria-label="Da dove volete iniziare">
