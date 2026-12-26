@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" role="img" aria-label="Impresa Funebre Lughese di Pirazzoli e Calderoni">
+  <defs>
+    <radialGradient id="g" cx="38%" cy="28%" r="85%">
+      <stop offset="0%" stop-color="#2b3fe2"/>
+      <stop offset="55%" stop-color="#0a14c4"/>
+      <stop offset="100%" stop-color="#00009a"/>
+    </radialGradient>
+    <path id="arc" d="M 70,110 A 150,76 0 0 1 370,110" fill="none"/>
+  </defs>
+  <ellipse cx="220" cy="112" rx="214" ry="106" fill="url(#g)" stroke="#000078" stroke-width="3"/>
+  <ellipse cx="220" cy="112" rx="205" ry="97" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.5"/>
+  <g fill="#ffffff" font-family="'Times New Roman', Times, Georgia, serif" text-anchor="middle">
+    <text font-size="26" letter-spacing="6">
+      <textPath href="#arc" startOffset="50%">IMPRESA FUNEBRE</textPath>
+    </text>
+    <text x="220" y="134" font-size="64" font-weight="600" letter-spacing="1">&#8220;LUGHESE&#8221;</text>
+    <text x="220" y="172" font-size="29">di Pirazzoli e Calderoni</text>
+  </g>
+</svg>

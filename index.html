@@ -1,10 +1,31 @@
 <!doctype html>
-<html lang="it">
+<html lang="it-IT">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impresa Funebre Lughese — Lugo | Reperibilità 24 ore su 24</title>
 <meta name="description" content="Impresa Funebre Lughese a Lugo: reperibilità 24 ore su 24, mezzi e personale propri, necrologi e preventivo chiaro in tutta la Bassa Romagna.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://michtru.github.io/impresa-funebre-lughese/">
+<meta name="theme-color" content="#071633">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Impresa Funebre Lughese">
+<meta property="og:title" content="Impresa Funebre Lughese — Lugo | Reperibilità 24 ore su 24">
+<meta property="og:description" content="Da oltre un secolo a Lugo, con mezzi e personale propri. Reperibilità 24 ore su 24, necrologi e preventivo chiaro in tutta la Bassa Romagna.">
+<meta property="og:url" content="https://michtru.github.io/impresa-funebre-lughese/">
+<meta property="og:image" content="https://michtru.github.io/impresa-funebre-lughese/og-image.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’auto funebre dell’Impresa Funebre Lughese davanti alla Rocca di Lugo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Impresa Funebre Lughese — Lugo | Reperibilità 24 ore su 24">
+<meta name="twitter:description" content="Da oltre un secolo a Lugo, con mezzi e personale propri. Reperibilità 24 ore su 24 in tutta la Bassa Romagna.">
+<meta name="twitter:image" content="https://michtru.github.io/impresa-funebre-lughese/og-image.svg">
+<meta name="geo.region" content="IT-RA">
+<meta name="geo.placename" content="Lugo">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,14 +42,15 @@
   a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
   .utility{background:#02050d;color:#dbe6ff;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
   .utility-inner{max-width:1440px;margin:auto;padding:.55rem 2rem;display:flex;justify-content:space-between;gap:1rem}
-  .utility
-  header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
-  .header-inner{max-width:1440px;margin:auto;padding:.8rem 2rem;display:flex;align-items:center;gap:2rem}
-  .logo{width:176px;height:auto;display:block}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-inner{max-width:1440px;margin:auto;padding:.5rem 2rem;display:flex;align-items:center;gap:2rem}
+  .logo{width:148px;height:auto;display:block}
+  section[id]{scroll-margin-top:104px}
   nav{display:flex;gap:1.7rem;margin-left:auto;font-size:.82rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
   nav a{text-decoration:none;color:#26324a}
   nav a:hover{color:var(--blue)}
   .text-size{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:#fff;font:800 1rem Manrope;cursor:pointer}
+  .text-size[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
   .phone{display:flex;align-items:center;gap:.7rem;background:var(--blue);color:#fff;text-decoration:none;border-radius:999px;padding:.55rem .6rem .55rem 1.1rem;line-height:1.05;box-shadow:0 12px 28px rgba(10,42,143,.24)}
   .phone small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c9d9ff}
   .phone strong{font-size:1.08rem;letter-spacing:.02em}
@@ -71,8 +93,9 @@
   @media (max-width:900px){
     .utility-inner{padding:.55rem 1rem}
     .utility .right{display:none}
-    .header-inner{padding:.65rem 1rem;gap:.7rem}
-    .logo{width:132px}
+    .header-inner{padding:.45rem 1rem;gap:.7rem}
+    .logo{width:112px}
+    section[id]{scroll-margin-top:84px}
     nav{display:none}
     .text-size{margin-left:auto;width:44px;height:44px}
     .phone{padding:.45rem .5rem .45rem .85rem}
@@ -104,7 +127,7 @@
   .section-head{display:grid;grid-template-columns:1fr 220px;gap:2rem;align-items:start;margin-bottom:2.6rem}
   .section-head .kicker{grid-column:2;grid-row:1;text-align:right}
   .section-head .title{grid-column:1;grid-row:1}
-  .kicker{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);padding-top:1rem}
+  .kicker{font-size:.84rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#475467;padding-top:1rem}
   .section h2.title{margin:0;font-size:clamp(2.3rem,4vw,3.7rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;max-width:18ch}
   .section h2.title em{font-family:Fraunces,Georgia,serif;font-weight:500;color:var(--blue)}
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
@@ -156,7 +179,7 @@
   .duo p{line-height:1.6;color:#dbe6ff}
   .duo .light p{color:var(--grey)}
   .duo ol,.duo ul{line-height:1.7;padding-left:1.25rem}
-  .btn{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;border-radius:999px;padding:.8rem 1.3rem;font-weight:800;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-family:Manrope}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;border-radius:999px;padding:.8rem 1.3rem;font:800 1rem/1.2 Manrope;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
   .btn.blue{background:var(--blue);border-color:var(--blue);color:#fff}
   .quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
   .quote-points{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:1rem}
@@ -197,7 +220,7 @@
   .footer-credit{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(169,198,255,.16)}
   .footer-credit p{color:#8ea3c7;font-size:.9rem;margin:0}
   .vora-credit{display:flex;align-items:center;gap:.8rem;color:#8ea3c7;font-size:.85rem;text-decoration:none}
-  .vora-credit img{height:36px;width:auto;display:block}
+  .vora-credit img{height:30px;width:auto;display:block}
   .sticky-call{display:none}
   @media (max-width:900px){
     .section{padding:3.6rem 1rem}
@@ -222,7 +245,7 @@
     .sticky-call .where{background:#fff;color:var(--ink);border:1px solid var(--line)}
   }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FuneralHome","name":"Impresa Funebre Lughese di Pirazzoli e Calderoni","telephone":"+39054522688","email":"iflughese@live.it","address":[{"@type":"PostalAddress","streetAddress":"Via Manfredi 24","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"},{"@type":"PostalAddress","streetAddress":"Viale Dante 70/2","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"}],"openingHours":"Mo-Su 00:00-23:59","areaServed":["Lugo","Alfonsine","Bagnacavallo","Bagnara di Romagna","Conselice","Cotignola","Fusignano","Massa Lombarda","Sant'Agata sul Santerno","Ravenna","Faenza"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FuneralHome","@id":"https://michtru.github.io/impresa-funebre-lughese/#impresa","name":"Impresa Funebre Lughese di Pirazzoli e Calderoni","description":"Impresa funebre a Lugo da oltre un secolo, con mezzi e personale propri, reperibilità 24 ore su 24 in tutta la Bassa Romagna.","url":"https://michtru.github.io/impresa-funebre-lughese/","telephone":"+39054522688","email":"iflughese@live.it","vatID":"IT00368890398","taxID":"00368890398","image":"https://michtru.github.io/impresa-funebre-lughese/og-image.svg","logo":"https://michtru.github.io/impresa-funebre-lughese/favicon.svg","address":{"@type":"PostalAddress","streetAddress":"Via Manfredi 24","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"24:00"},"areaServed":[{"@type":"City","name":"Lugo"},{"@type":"City","name":"Alfonsine"},{"@type":"City","name":"Bagnacavallo"},{"@type":"City","name":"Bagnara di Romagna"},{"@type":"City","name":"Conselice"},{"@type":"City","name":"Cotignola"},{"@type":"City","name":"Fusignano"},{"@type":"City","name":"Massa Lombarda"},{"@type":"City","name":"Sant'Agata sul Santerno"},{"@type":"City","name":"Ravenna"},{"@type":"City","name":"Faenza"}],"inLanguage":"it-IT"},{"@type":"FuneralHome","@id":"https://michtru.github.io/impresa-funebre-lughese/#viale-dante","name":"Impresa Funebre Lughese di Pirazzoli e Calderoni — Viale Dante","url":"https://michtru.github.io/impresa-funebre-lughese/","telephone":"+39054522688","branchOf":{"@id":"https://michtru.github.io/impresa-funebre-lughese/#impresa"},"address":{"@type":"PostalAddress","streetAddress":"Viale Dante 70/2","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"24:00"}},{"@type":"FAQPage","@id":"https://michtru.github.io/impresa-funebre-lughese/#faq","inLanguage":"it-IT","mainEntity":[{"@type":"Question","name":"Cosa devo fare quando muore una persona in casa?","acceptedAnswer":{"@type":"Answer","text":"Chiamate il medico curante o la guardia medica per la constatazione del decesso, poi chiamateci al 0545 22688 a qualsiasi ora: ci occupiamo noi del trasferimento, della camera ardente e di tutte le pratiche. Non dovete spostare nulla né compilare moduli da soli."}},{"@type":"Question","name":"E se il decesso avviene in ospedale o in struttura?","acceptedAnswer":{"@type":"Answer","text":"Avvisateci appena possibile, anche di notte: coordiniamo noi il trasferimento dall’ospedale alla camera ardente e seguiamo la documentazione necessaria."}},{"@type":"Question","name":"Quanto costa un funerale?","acceptedAnswer":{"@type":"Answer","text":"Dipende dalle scelte della famiglia: tipo di cerimonia, cofano, fiori, sepoltura o cremazione. Per questo prepariamo un preventivo scritto e gratuito, voce per voce, con soluzioni per ogni budget."}},{"@type":"Question","name":"Fate cremazioni e trasporti all’estero?","acceptedAnswer":{"@type":"Answer","text":"Sì: seguiamo le pratiche per la cremazione, la scelta dell’urna e la destinazione delle ceneri. Con mezzi e personale propri effettuiamo trasporti in tutta Italia e all’estero, compresi i rimpatri."}},{"@type":"Question","name":"In quali comuni operate?","acceptedAnswer":{"@type":"Answer","text":"In tutta la Bassa Romagna — Lugo, Alfonsine, Bagnacavallo, Bagnara di Romagna, Conselice, Cotignola, Fusignano, Massa Lombarda e Sant’Agata sul Santerno — oltre a Ravenna, Faenza e, per i trasporti, tutta Italia ed estero."}}]}]}</script>
 </head>
 <body>
 <div class="utility"><div class="utility-inner"><span>Reperibili ora, anche di notte e nei festivi</span><span class="right">Lugo, Bassa Romagna, Italia ed estero</span></div></div>
@@ -230,7 +253,7 @@
   <div class="header-inner">
     <a href="#" aria-label="Impresa Funebre Lughese, home"><img class="logo" data-img="assets/logo-lughese-header.svg" alt="Impresa Funebre Lughese di Pirazzoli e Calderoni"></a>
     <nav aria-label="Navigazione principale">
-      <a href="#cosa-fare">Aiuto immediato</a><a href="#necrologi">Necrologi</a><a href="#servizi">Servizi</a><a href="#storia">La storia</a><a href="#preventivo">Preventivo</a>
+      <a href="#aiuto">Aiuto immediato</a><a href="#necrologi">Necrologi</a><a href="#servizi">Servizi</a><a href="#storia">La storia</a><a href="#preventivo">Preventivo</a>
     </nav>
     <button class="text-size" type="button" aria-label="Ingrandisci il testo" aria-pressed="false">A+</button>
     <a class="phone" href="tel:+39054522688"><span><small>Chiamate ora</small><strong>0545 22688</strong></span></a>
@@ -264,7 +287,7 @@
   </section>
   <section class="paths" aria-label="Da dove volete iniziare">
     <a class="path" href="#aiuto"><span class="num">01</span><span><h2>È appena successo</h2><p>Chiamateci a qualsiasi ora. Vi diciamo subito i primi passi e veniamo noi.</p></span></a>
-    <a class="path" href="#necrologi"><span class="num">02</span><span><h2>Cerco un necrologio</h2><p>Avvisi aggiornati, orari e luoghi della cerimonia, da condividere con chi è lontano.</p></span></a>
+    <a class="path" href="#necrologi"><span class="num">02</span><span><h2>Cerco un necrologio</h2><p>Manifesti e avvisi di lutto. Per orari e luoghi della cerimonia chiamateci: vi rispondiamo subito.</p></span></a>
     <a class="path" href="#preventivo"><span class="num">03</span><span><h2>Voglio un preventivo chiaro</h2><p>Componete le scelte e ricevete le voci separate, prima di decidere.</p></span></a>
   </section>
 
@@ -338,9 +361,9 @@
     <div class="duo">
       <article class="panel dark">
         <h3>Avvisi di lutto</h3>
-        <p>Manifesti, necrologi e biglietti di partecipazione: li componiamo insieme a voi, li stampiamo e li affiggiamo nei comuni della Bassa Romagna. Qui sul sito troverete gli avvisi aggiornati, così parenti e conoscenti lontani sanno dove e quando dare l’ultimo saluto.</p>
-        <ol><li><strong>Testo e foto</strong> — testo e foto scelti con voi.</li><li><strong>Stampa e affissione</strong> — manifesti nei punti del comune.</li><li><strong>Online per chi è lontano</strong> — l’avviso resta consultabile e condivisibile.</li></ol>
-        <a class="btn" href="tel:+39054522688">Preparate il necrologio con noi</a>
+        <p>Manifesti, necrologi e biglietti di partecipazione: li componiamo insieme a voi, li stampiamo e li affiggiamo nei comuni della Bassa Romagna. Per sapere orari e luoghi di una cerimonia, chiamateci al 0545 22688: vi diciamo subito dove e quando dare l’ultimo saluto.</p>
+        <ol><li><strong>Testo e foto</strong> — testo e foto scelti con voi.</li><li><strong>Stampa e affissione</strong> — manifesti nei punti del comune.</li><li><strong>Per chi è lontano</strong> — orari e luoghi ve li diciamo al telefono, a qualsiasi ora.</li></ol>
+        <a class="btn" href="tel:+39054522688">Preparate il necrologio con noi: 0545 22688</a>
       </article>
       <article class="panel light" id="guida">
         <h3>Cosa fare, ora</h3>
