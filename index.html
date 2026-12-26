@@ -372,6 +372,51 @@
   .quote-photo{margin-top:auto;padding-top:28px}
   .quote-photo img{width:100%;height:230px;object-fit:cover;border-radius:18px;display:block}
   .quote-photo figcaption{font-size:13.5px;color:var(--muted);margin-top:12px}
+
+  /* ---------- v10: impaginazione (skill web_app_design) ---------- */
+  .about{padding-top:72px}
+  .section{padding-top:72px}
+  .about-top,.sec-head{grid-template-columns:230px 1fr;gap:48px}
+  .statement,.sec-title{justify-self:start;max-width:25ch}
+  .sec-head{margin-bottom:38px}
+  .sec-head .kicker,.about-top .kicker{padding-top:16px}
+  .bento{margin-top:42px}
+  .tile .num{margin-top:auto;padding-top:36px}
+  .tile .chips{margin-top:16px}
+  .marquee{margin-top:42px}
+  .servizi-grid{align-items:start}
+  .serv{min-height:0}
+  .serv img{height:156px;background:#dfe3ea}
+  .serv .chips{margin-top:16px;padding-top:0}
+  .serv-dark{min-height:322px}
+  .quote-copy{display:flex;flex-direction:column}
+  .quote-photo{flex:1;display:flex;flex-direction:column;margin-top:28px;padding-top:0}
+  .quote-photo img{flex:1;height:auto;min-height:230px}
+  .faq-a{max-width:88ch}
+  footer{margin-top:56px;padding-bottom:42px}
+  .finder-out{margin-top:28px}
+  @media (max-width:760px){
+    .about{padding-top:52px}
+    .section{padding-top:52px}
+    .about-top,.sec-head{grid-template-columns:1fr;gap:14px}
+    .sec-head{margin-bottom:28px}
+    .sec-head .kicker,.about-top .kicker{padding-top:0}
+    .bento{gap:12px;margin-top:32px}
+    .tile{padding:20px;min-height:0}
+    .tile .num{font-size:44px;margin-top:22px}
+    .fchip{border-radius:18px;min-height:58px}
+    .serv img{height:196px}
+    .serv-dark{min-height:0}
+    .steps-photo{position:relative;aspect-ratio:4/3;min-height:0;background:#dfe3ea}
+    .steps-photo img{position:absolute;inset:0}
+    .steps{gap:12px}
+    .step{padding:20px}
+    .timeline{gap:12px}
+    .quote-photo img{min-height:200px;height:200px;flex:none}
+    .cchip{padding:10px 14px;font-size:14px}
+    .gal-item{flex-basis:82%}
+    footer{margin-top:44px}
+  }
 </style>
 <meta property="og:title" content="Impresa Funebre Lughese — Lugo | Reperibilità 24 ore su 24">
 <meta property="og:description" content="Da oltre un secolo accanto alle famiglie della Bassa Romagna. Mezzi e personale propri, preventivo gratuito e chiaro.">
@@ -428,7 +473,7 @@
     <div class="chips"><span>Comune</span><span>Cimitero</span><span>Cremazione</span><span>Trasferimenti</span></div>
   </article>
   <article class="card card-photo">
-    <img loading="lazy" decoding="async" data-img="assets/foto-2.jpg" alt="Composizione floreale per cerimonia funebre">
+    <img data-img="assets/foto-2.jpg" alt="Composizione floreale per cerimonia funebre">
     <div class="over"><h3>Fiori e allestimenti</h3></div>
   </article>
   <article class="card card-dark card-pad">
@@ -442,7 +487,7 @@
     <p>Stampa e affissione curate da noi, in tempi rapidi.</p>
   </article>
   <article class="card card-photo">
-    <img loading="lazy" decoding="async" data-img="assets/foto-060.jpg" alt="I mezzi dell'Impresa Funebre Lughese davanti alla sede">
+    <img data-img="assets/foto-060.jpg" alt="I mezzi dell'Impresa Funebre Lughese davanti alla sede">
     <div class="over"><h3>Trasporti in Italia e all'estero</h3></div>
   </article>
 </div>
@@ -451,9 +496,9 @@
   <div class="about-top">
     <p class="kicker">Chi siamo</p>
     <h2 class="statement">Un'impresa di famiglia che accompagna Lugo
-      <span class="pill-img"><img loading="lazy" decoding="async" data-img="assets/foto-065.jpg" alt=""></span>
+      <span class="pill-img"><img data-img="assets/foto-065.jpg" alt=""></span>
       da oltre un secolo, con <span class="serif">discrezione</span>
-      <span class="pill-img"><img loading="lazy" decoding="async" data-img="assets/foto-2.jpg" alt=""></span>
+      <span class="pill-img"><img data-img="assets/foto-2.jpg" alt=""></span>
       e presenza vera.</h2>
   </div>
 
@@ -473,7 +518,7 @@
       <p>Anni di presenza a Lugo, tramandata di generazione in generazione.</p>
     </article>
     <article class="tile tile-photo">
-      <img loading="lazy" decoding="async" data-img="assets/foto-057.jpg" alt="Corteo funebre storico dell'Impresa Funebre Lughese">
+      <img data-img="assets/foto-057.jpg" alt="Corteo funebre storico dell'Impresa Funebre Lughese">
       <div class="over">
         <p class="num">Ieri, come oggi</p>
         <p>La stessa impresa, gli stessi valori. Cambiano i mezzi, non la cura.</p>
@@ -531,12 +576,12 @@
   </div>
   <div class="servizi-grid">
     <article class="serv">
-      <img loading="lazy" decoding="async" data-img="assets/foto-063.jpg" alt="Il personale dell'Impresa Funebre Lughese in ufficio">
+      <img data-img="assets/foto-063.jpg" alt="Il personale dell'Impresa Funebre Lughese in ufficio">
       <div class="body"><h3>Organizzazione completa</h3>
       <p>Rito religioso o civile, cerimonia e sepoltura: coordiniamo ogni passaggio con la famiglia, senza farvi correre da un ufficio all'altro.</p></div>
     </article>
     <article class="serv">
-      <img loading="lazy" decoding="async" data-img="assets/foto-2.jpg" alt="Composizione floreale per la cerimonia">
+      <img data-img="assets/foto-2.jpg" alt="Composizione floreale per la cerimonia">
       <div class="body"><h3>Camera ardente e fiori</h3>
       <p>Allestimento della camera ardente, vestizione e composizioni floreali scelte insieme a voi, con cura e discrezione.</p></div>
     </article>
@@ -545,7 +590,7 @@
       <p>Comune, cimitero, cremazione, trasferimenti: la burocrazia la seguiamo noi, dall'inizio alla fine.</p></div>
     </article>
     <article class="serv">
-      <img loading="lazy" decoding="async" data-img="assets/foto-060.jpg" alt="I mezzi propri dell'Impresa Funebre Lughese">
+      <img data-img="assets/foto-060.jpg" alt="I mezzi propri dell'Impresa Funebre Lughese">
       <div class="body"><h3>Trasporti in Italia e all'estero</h3>
       <p>Mezzi propri e personale proprio, anche per rimpatri e trasferimenti internazionali, con servizio navetta per i familiari.</p></div>
     </article>
@@ -569,7 +614,7 @@
     <h2 class="sec-title">Tre passi, <span class="serif">e non siete più soli.</span></h2>
   </div>
   <div class="steps">
-    <figure class="steps-photo"><img loading="lazy" decoding="async" data-img="assets/foto-054.jpg" alt="Pirazzoli e Calderoni negli uffici di Lugo"></figure>
+    <figure class="steps-photo"><img data-img="assets/foto-054.jpg" alt="Pirazzoli e Calderoni negli uffici di Lugo"></figure>
     <div class="step-list">
       <article class="step"><p class="n">1</p><div><h3>Ci chiamate, a qualsiasi ora</h3>
         <p>Di giorno, di notte, nei festivi: al 0545 22688 risponde l'impresa, reperibile 24 ore su 24.</p></div></article>
@@ -597,11 +642,11 @@
     <p class="cmp-caption">Stesso luogo, stessa impresa. <strong>Trascinate</strong>: cambiano i mezzi, non la cura.</p>
   </div>
   <div class="gallery" aria-label="Foto storiche dell'impresa">
-    <button class="gal-item" data-full="assets/foto-057.jpg"><img loading="lazy" data-img="assets/foto-057.jpg" alt="Corteo funebre storico con auto d'epoca"></button>
-    <button class="gal-item" data-full="assets/foto-058.jpg"><img loading="lazy" data-img="assets/foto-058.jpg" alt="Corteo storico con biciclette e auto d'epoca"></button>
-    <button class="gal-item" data-full="assets/foto-066.jpg"><img loading="lazy" data-img="assets/foto-066.jpg" alt="Corteo storico per le vie di Lugo"></button>
-    <button class="gal-item" data-full="assets/foto-056.jpg"><img loading="lazy" data-img="assets/foto-056.jpg" alt="Lungo corteo storico davanti alla Rocca"></button>
-    <button class="gal-item" data-full="assets/foto-067.jpg"><img loading="lazy" data-img="assets/foto-067.jpg" alt="Auto funebre d'epoca con corone di fiori"></button>
+    <button class="gal-item" data-full="assets/foto-057.jpg"><img data-img="assets/foto-057.jpg" alt="Corteo funebre storico con auto d'epoca"></button>
+    <button class="gal-item" data-full="assets/foto-058.jpg"><img data-img="assets/foto-058.jpg" alt="Corteo storico con biciclette e auto d'epoca"></button>
+    <button class="gal-item" data-full="assets/foto-066.jpg"><img data-img="assets/foto-066.jpg" alt="Corteo storico per le vie di Lugo"></button>
+    <button class="gal-item" data-full="assets/foto-056.jpg"><img data-img="assets/foto-056.jpg" alt="Lungo corteo storico davanti alla Rocca"></button>
+    <button class="gal-item" data-full="assets/foto-067.jpg"><img data-img="assets/foto-067.jpg" alt="Auto funebre d'epoca con corone di fiori"></button>
   </div>
   <dialog id="lightbox" aria-label="Foto storica ingrandita">
     <button id="lightbox-close" aria-label="Chiudi">×</button>
@@ -629,7 +674,7 @@
         <li><strong>Soluzioni per ogni budget</strong>, con la stessa cura e la stessa dignità.</li>
         <li><strong>Nessun impegno</strong>: il preventivo è gratuito e potete valutarlo con calma, in famiglia.</li>
       </ul>
-      <figure class="quote-photo"><img loading="lazy" data-img="assets/foto-061.jpg" alt="La sede Lughese in viale Dante a Lugo">
+      <figure class="quote-photo"><img data-img="assets/foto-061.jpg" alt="La sede Lughese in viale Dante a Lugo">
       <figcaption>Preferite parlarne di persona? Vi aspettiamo in sede, a Lugo.</figcaption></figure>
     </div>
     <form class="quote" id="quote-form">
@@ -708,14 +753,14 @@
   </div>
   <div class="sedi">
     <article class="sede">
-      <img loading="lazy" decoding="async" data-img="assets/foto-053.jpg" alt="La sede dell'Impresa Funebre Lughese in via Manfredi a Lugo">
+      <img data-img="assets/foto-053.jpg" alt="La sede dell'Impresa Funebre Lughese in via Manfredi a Lugo">
       <div class="body">
         <div><h3>Via Manfredi 24</h3><p>48022 Lugo (RA)<br>Reperibilità 24 ore su 24, tutti i giorni.</p></div>
         <a class="btn-blue" href="https://www.google.com/maps/search/?api=1&query=Impresa+Funebre+Lughese+Via+Manfredi+24+Lugo" target="_blank" rel="noopener">Indicazioni ↗</a>
       </div>
     </article>
     <article class="sede">
-      <img loading="lazy" decoding="async" data-img="assets/foto-061.jpg" alt="La sede dell'Impresa Funebre Lughese in viale Dante a Lugo">
+      <img data-img="assets/foto-061.jpg" alt="La sede dell'Impresa Funebre Lughese in viale Dante a Lugo">
       <div class="body">
         <div><h3>Viale Dante 70/2</h3><p>48022 Lugo (RA)<br>Telefono 0545 22688, anche di notte.</p></div>
         <a class="btn-blue" href="https://www.google.com/maps/search/?api=1&query=Impresa+Funebre+Lughese+Viale+Dante+70+Lugo" target="_blank" rel="noopener">Indicazioni ↗</a>
