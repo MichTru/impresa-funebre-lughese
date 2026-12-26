@@ -102,7 +102,9 @@
 
   /* ---- Home sections ---- */
   .section{max-width:1376px;margin:auto;padding:5.5rem 2rem}
-  .section-head{display:grid;grid-template-columns:220px 1fr;gap:2rem;align-items:start;margin-bottom:2.6rem}
+  .section-head{display:grid;grid-template-columns:1fr 220px;gap:2rem;align-items:start;margin-bottom:2.6rem}
+  .section-head .kicker{grid-column:2;grid-row:1;text-align:right}
+  .section-head .title{grid-column:1;grid-row:1}
   .kicker{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);padding-top:1rem}
   .kicker:before{content:"●";color:var(--accent);font-size:.55rem;margin-right:.6rem;vertical-align:2px}
   .section h2.title{margin:0;font-size:clamp(2.3rem,4vw,3.7rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;max-width:18ch}
@@ -193,6 +195,8 @@
   @media (max-width:900px){
     .section{padding:3.6rem 1rem}
     .section-head{grid-template-columns:1fr;gap:.8rem;margin-bottom:1.8rem}
+    .section-head .kicker{grid-column:1;grid-row:1;text-align:right}
+    .section-head .title{grid-column:1;grid-row:2}
     .kicker{padding-top:0}
     .about-grid,.services-grid,.quote-grid,.duo,.sedi{grid-template-columns:1fr;gap:1.6rem}
     .dark-panel{padding:1.7rem 1.25rem;border-radius:28px}
