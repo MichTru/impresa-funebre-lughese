@@ -55,7 +55,7 @@
   .phone small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c9d9ff}
   .phone strong{font-size:1.08rem;letter-spacing:.02em}
   .phone .arrow{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:1.1rem;font-weight:800}
-  .hero{max-width:1440px;margin:auto;display:grid;grid-template-columns:.94fr 1.06fr;min-height:660px;background:var(--navy)}
+  .hero{max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr;min-height:0;background:var(--navy)}
   .hero-copy{position:relative;overflow:hidden;padding:4.2rem 3.4rem 2.2rem;color:#fff;background:radial-gradient(720px 520px at 8% 0%,#123a8f 0%,rgba(18,58,143,0) 58%),linear-gradient(155deg,#050b18 0%,#071633 58%,#0a2a66 100%)}
   .eyebrow{display:inline-flex;align-items:center;gap:.6rem;border:1px solid rgba(169,198,255,.42);border-radius:999px;padding:.5rem .85rem;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#dbe6ff}
   h1{margin:1.55rem 0 1.25rem;font-size:clamp(3.1rem,4.55vw,4.65rem);line-height:1.0;letter-spacing:-.045em;font-weight:800;max-width:12ch}
@@ -306,6 +306,8 @@
   @media (prefers-reduced-motion:reduce){.comuni-track{animation:none;flex-wrap:wrap;white-space:normal;width:auto;padding:0 1.2rem}}
   .about-grid>*{min-width:0}
   html,body{overflow-x:clip}
+  .hero-copy{padding-left:max(3.4rem,6vw);padding-right:max(3.4rem,6vw)}
+  .hero-copy .lead{max-width:38rem}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FuneralHome","@id":"https://michtru.github.io/impresa-funebre-lughese/#impresa","name":"Impresa Funebre Lughese di Pirazzoli e Calderoni","description":"Impresa funebre a Lugo da oltre un secolo, con mezzi e personale propri, reperibilità 24 ore su 24 in tutta la Bassa Romagna.","url":"https://michtru.github.io/impresa-funebre-lughese/","telephone":"+39054522688","email":"iflughese@live.it","vatID":"IT00368890398","taxID":"00368890398","image":"https://michtru.github.io/impresa-funebre-lughese/og-image.svg","logo":"https://michtru.github.io/impresa-funebre-lughese/favicon.svg","address":{"@type":"PostalAddress","streetAddress":"Via Manfredi 24","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"24:00"},"areaServed":[{"@type":"City","name":"Lugo"},{"@type":"City","name":"Alfonsine"},{"@type":"City","name":"Bagnacavallo"},{"@type":"City","name":"Bagnara di Romagna"},{"@type":"City","name":"Conselice"},{"@type":"City","name":"Cotignola"},{"@type":"City","name":"Fusignano"},{"@type":"City","name":"Massa Lombarda"},{"@type":"City","name":"Sant'Agata sul Santerno"},{"@type":"City","name":"Ravenna"},{"@type":"City","name":"Faenza"}],"inLanguage":"it-IT"},{"@type":"FuneralHome","@id":"https://michtru.github.io/impresa-funebre-lughese/#viale-dante","name":"Impresa Funebre Lughese di Pirazzoli e Calderoni — Viale Dante","url":"https://michtru.github.io/impresa-funebre-lughese/","telephone":"+39054522688","branchOf":{"@id":"https://michtru.github.io/impresa-funebre-lughese/#impresa"},"address":{"@type":"PostalAddress","streetAddress":"Viale Dante 70/2","postalCode":"48022","addressLocality":"Lugo","addressRegion":"RA","addressCountry":"IT"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"24:00"}},{"@type":"FAQPage","@id":"https://michtru.github.io/impresa-funebre-lughese/#faq","inLanguage":"it-IT","mainEntity":[{"@type":"Question","name":"Cosa devo fare quando muore una persona in casa?","acceptedAnswer":{"@type":"Answer","text":"Chiamate il medico curante o la guardia medica per la constatazione del decesso, poi chiamateci al 0545 22688 a qualsiasi ora: ci occupiamo noi del trasferimento, della camera ardente e di tutte le pratiche. Non dovete spostare nulla né compilare moduli da soli."}},{"@type":"Question","name":"E se il decesso avviene in ospedale o in struttura?","acceptedAnswer":{"@type":"Answer","text":"Avvisateci appena possibile, anche di notte: coordiniamo noi il trasferimento dall’ospedale alla camera ardente e seguiamo la documentazione necessaria."}},{"@type":"Question","name":"Quanto costa un funerale?","acceptedAnswer":{"@type":"Answer","text":"Dipende dalle scelte della famiglia: tipo di cerimonia, cofano, fiori, sepoltura o cremazione. Per questo prepariamo un preventivo scritto e gratuito, voce per voce, con le voci facoltative separate da quelle obbligatorie."}},{"@type":"Question","name":"Fate cremazioni e trasporti all’estero?","acceptedAnswer":{"@type":"Answer","text":"Sì: seguiamo le pratiche per la cremazione, la scelta dell’urna e la destinazione delle ceneri. Con mezzi e personale propri effettuiamo trasporti in tutta Italia e all’estero, compresi i rimpatri."}},{"@type":"Question","name":"In quali comuni operate?","acceptedAnswer":{"@type":"Answer","text":"In tutta la Bassa Romagna — Lugo, Alfonsine, Bagnacavallo, Bagnara di Romagna, Conselice, Cotignola, Fusignano, Massa Lombarda e Sant’Agata sul Santerno — oltre a Ravenna, Faenza e, per i trasporti, tutta Italia ed estero."}}]}]}</script>
 </head>
@@ -355,7 +357,6 @@
   <section class="hero" aria-labelledby="titolo">
     <div class="hero-copy">
       <img class="watermark" data-img="assets/croce-filigrana.svg" alt="" aria-hidden="true">
-      <span class="eyebrow">Da oltre un secolo a Lugo</span>
       <h1 id="titolo">A Lugo,<br>da oltre<br>un secolo,<br><em>ci siamo<br>noi.</em></h1>
       <p class="lead">Pirazzoli e Calderoni, mezzi propri, nessuna impresa associata. Una telefonata, e il resto lo seguiamo noi.</p>
       <div class="cta-row">
@@ -364,7 +365,7 @@
       </div>
       <div class="owners">
         <img data-img="assets/foto-titolari-crop.jpg" alt="Pirazzoli e Calderoni, titolari dell’Impresa Funebre Lughese">
-        <p><strong>Pirazzoli e Calderoni</strong><br>Le famiglie Pirazzoli e Calderoni.</p>
+        <p><strong>Pirazzoli e Calderoni</strong><br>Chi vi risponde, vi segue fino alla fine.</p>
       </div>
       <div class="proof" aria-label="Punti di forza">
         <div><strong>Oltre un secolo</strong><span>Presenza storica a Lugo</span></div>
@@ -372,9 +373,6 @@
         <div><strong>9 comuni</strong><span>Tutta la Bassa Romagna</span></div>
       </div>
     </div>
-    <figure class="hero-photo" style="margin:0">
-      <img data-img="assets/hero-banner.jpg" alt="L’auto funebre dell’Impresa Funebre Lughese davanti alla Rocca di Lugo">
-    </figure>
   </section>
   <section class="paths" aria-label="Da dove volete iniziare">
     <a class="path" href="#aiuto"><span class="num">01</span><span><h2>È appena successo</h2><p>Chiamateci a qualsiasi ora. Vi diciamo subito i primi passi e veniamo noi.</p></span></a>
